@@ -15,3 +15,5 @@ coverage/
 *.lnk
 *.pt
 day10_plot.png
+docs/pastview.md
+docs/COURSE_EXPANSION_PROMPT.md

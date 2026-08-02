@@ -81,8 +81,6 @@ Linux / macOS 使用 `start.sh` 或手动启动（`source .venv/bin/activate` �
 - 实验只允许 `math`、`statistics`、`numpy`、`pandas`、`sklearn`、`torch`、`matplotlib`，单块 ≤ 8000 字符，运行 ≤ 10 秒，并固定随机种子。
 - `work/` 下的脚本负责内容生成与验证：`validate_days.py` 会运行全部课程实验并对比输出、统计正文字数；修改课程后运行它确认无回归。
 
-详细规范见 [docs/COURSE_EXPANSION_PROMPT.md](docs/COURSE_EXPANSION_PROMPT.md)。
-
 ## 打包为免安装 EXE（Windows）
 
 运行 `build-one-click.bat`，脚本会：用虚拟环境构建前端、安装 PyInstaller、把后端与前端打包成 `dist\AI-Learning-Lab\AI-Learning-Lab.exe`，并生成 `dist\AI-Learning-Lab.zip` 分发包。
