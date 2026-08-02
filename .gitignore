@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+node_modules/
+dist/
+frontend_dist/
+build/
+work/
+AI-Learning-Lab.spec
+frontend/tsconfig.tsbuildinfo
+coverage/
+.DS_Store
+*.lnk
+*.pt
+day10_plot.png

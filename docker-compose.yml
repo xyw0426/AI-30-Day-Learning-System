@@ -1,0 +1,9 @@
+services:
+  ai-learning:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - TUTOR_PROVIDER=mock
